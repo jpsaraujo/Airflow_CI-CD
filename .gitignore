@@ -1,0 +1,42 @@
+# Ambiente
+.env
+*.env.local
+
+# Credenciais GCP (NUNCA commitar)
+credentials/
+*.json
+
+# Logs do Airflow
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Mypy / Ruff
+.mypy_cache/
+.ruff_cache/
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
